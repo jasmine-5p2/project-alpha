@@ -1,0 +1,22 @@
+# Auto detect text files and set them to LF
+* text=auto
+
+# Set the default behavior, in case people don't have core.autocrlf set.
+* text=auto eol=lf
+
+# Explicitly declare files that should always have CRLF line endings on checkout.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Explicitly declare files that should always have LF line endings on checkout.
+*.sh text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
